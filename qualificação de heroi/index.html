@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    img {
+      width: 100%;
+      height: auto;
+    }
+  </style>
+  <body>
+    <main>
+      <div>
+        <img src="capaDoMago.jpg" alt="fundo de tela" />
+      </div>
+    </main>
+
+    <script>
+      // 1. Perguntando o nome do herói
+      let nome = prompt("Qual é o nome do seu herói?");
+
+      // 2. Perguntando o XP e convertendo para número (o prompt sempre devolve texto/string)
+      let xp = parseInt(prompt("Quanto de XP o herói " + nome + " possui?"));
+
+      let nivel = "";
+
+      // 3. Estrutura de decisão (usando o if/else que é mais natural aqui)
+      if (xp < 1000) {
+        nivel = "Ferro";
+      } else if (xp <= 2000) {
+        nivel = "Bronze";
+      } else if (xp <= 5000) {
+        nivel = "Prata";
+      } else if (xp <= 7000) {
+        nivel = "Ouro";
+      } else if (xp <= 8000) {
+        nivel = "Platina";
+      } else if (xp <= 9000) {
+        nivel = "Ascendente";
+      } else if (xp <= 10000) {
+        nivel = "Imortal";
+      } else {
+        nivel = "Radiante";
+      }
+
+      // 4. Exibindo o resultado final
+      alert("O Herói de nome" + nome + "está no nível de " + nivel);
+      console.log(" O Herói de nome" + nome + "está no nível de " + nivel);
+    </script>
+  </body>
+</html>
